@@ -23,7 +23,7 @@ Running inside a sleek, **ANSI-colored Command Prompt (CMD) interface**, Hyperio
 ## ✨ Key Features
 
 * **🧠 Adaptive Model Priority & Escalation:** Starts with the ultra-fast **Gemini 3.5 Flash-Lite** for instant, low-latency responses. If a model is busy, overloaded, or hits a usage limit, Hyperion automatically escalates through higher-tier models up to **Gemini 3.8 Pro** to keep execution moving smoothly.
-* **🔄 5-Key Gemini Failover Rotation:** Configure up to **5 Google Gemini API keys** right from the terminal prompt. Alongside model escalation, Hyperion seamlessly rotates across your active API keys whenever a key runs out of quota.
+* **🔄 10-Key Gemini Failover Rotation:** Configure up to **10 Google Gemini API keys** right from the terminal prompt. Alongside model escalation, Hyperion seamlessly rotates across your active API keys whenever a key runs out of quota.
 * **🤖 Pure Hands-Free Execution:** Built strictly for autonomous completion—Hyperion directly clicks, types, and progresses through tasks rather than displaying hints.
 * **🔘 Multiple-Choice (MCQ) Solving:** Scans on-screen radio buttons, checkboxes, and option cards, selects the accurate answer, and locks it in.
 * **🔽 Dropdown Menu Navigation:** Automatically opens dropdown lists, locates the matching option, and selects it.
