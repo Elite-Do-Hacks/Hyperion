@@ -1,22 +1,3 @@
-"""
-Hyperion - screen-reading quiz assistant (PyAutoGUI + google-genai + Pydantic)
-
-Setup (Windows):
-    pip install pyautogui keyboard pillow pydantic google-genai
-
-API Key Profiles:
-    Saved locally in hyperion_profiles.json (next to Main.py).
-    At startup, press Enter to load your last-used profile instantly, pick a profile number,
-    or create/delete profiles.
-
-Controls:
-    ESC (hold briefly) ........ stop the bot
-    Mouse to top-left corner .. PyAutoGUI failsafe stop
-
-Terminal output looks like Minecraft chat:   <Hyperion> message
-Set NO_COLOR=1 to turn colors off.
-"""
-
 import ctypes
 import difflib
 import getpass
