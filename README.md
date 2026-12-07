@@ -1,5 +1,6 @@
 <div align="center">
-# HYPERION
+
+# 💠 HYPERION
 **Fully Autonomous Screen-to-Answer Quiz & Form Engine.**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
