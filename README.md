@@ -3,10 +3,10 @@
 # 💠 HYPERION
 **Fully Autonomous Screen-to-Answer Quiz & Form Engine.**
 
-[![Platform](https://shields.io)](#)
-[![Python](https://shields.io)](#)
-[![AI Engine](https://shields.io)](#)
-[![Failover](https://shields.io)](#)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![AI Engine](https://img.shields.io/badge/AI%20Engine-Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](#)
+[![Failover](https://img.shields.io/badge/Failover-10--Key%20Rotation-2EA44F?style=for-the-badge)](#)
 
 *Scan. Solve. Advance. Zero Interruptions.*
 
@@ -18,7 +18,7 @@
 
 **Hyperion** is a fully autonomous desktop automation engine powered by **Google Gemini**. Built for end-to-end execution rather than passive assistance, Hyperion reads your screen in real time, answers questions directly, and automatically navigates through entire multi-page quizzes or forms without manual intervention.
 
-Running inside a sleek, **ANSI-colored Command Prompt (CMD) interface**, Hyperion combines **Adaptive Model Escalation** (scaling dynamically from **Gemini 3.5 Flash-Lite** up to **Gemini 3.8 Pro**) with a **5-Key Failover System** so your session never stalls due to busy servers or quota limits.
+Running inside a sleek, **ANSI-colored Command Prompt (CMD) interface**, Hyperion combines **Adaptive Model Escalation** (scaling dynamically from **Gemini 3.5 Flash-Lite** up to **Gemini 3.8 Pro**) with a **10-Key Failover System** so your session never stalls due to busy servers or quota limits.
 
 ## ✨ Key Features
 
@@ -50,37 +50,5 @@ Running inside a sleek, **ANSI-colored Command Prompt (CMD) interface**, Hyperio
 ### Option 2: Run from Source
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com)
    cd Hyperion
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Launch Hyperion:**
-   ```bash
-   python main.py
-   ```
-
-## 🎮 How It Works
-
-1. Open your quiz or form on your primary monitor.
-2. Launch **Hyperion** and input up to **5 Google Gemini API keys** into the interactive terminal prompt.
-3. Start the autonomous loop:
-   * Captures the active screen and sends visual context to **Gemini 3.5 Flash-Lite** first for maximum speed.
-   * Automatically escalates to stronger models (up to **Gemini 3.8 Pro**) or rotates to the next API key if the active endpoint is busy or rate-limited, printing color-coded status updates in CMD.
-   * Identifies the element type (**MCQ**, **Dropdown**, **Text Blank**, or **Navigation Prompt**).
-   * Executes the click or keystroke, presses `Enter` / clicks **Next** or **OK**, and immediately moves to the next screen.
-4. **Emergency Stop:** Press **`ESC`** or move your mouse cursor sharply into any **screen corner** to immediately abort the loop and regain manual control.
-
-## ⚠️ Disclaimer
-
-Hyperion is created strictly for **educational, accessibility, and automation research purposes**. Users are responsible for complying with the terms of service and policies of any platform they use this software with.
-
----
-
-<div align="center">
-  Built by <a href="https://github.com"><strong>Elite-Do-Hacks</strong></a>
-</div>
