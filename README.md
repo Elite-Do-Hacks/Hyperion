@@ -45,7 +45,7 @@ Running inside a sleek, **ANSI-colored Command Prompt (CMD) interface**, Hyperio
 ### Option 1: Standalone Executable (Recommended)
 1. Go to the [**Releases**](https://github.com) page.
 2. Download the latest `Hyperion.exe` release.
-3. Run the executable to launch the ANSI-colored CMD console and enter between **1 and 5 Gemini API keys** when prompted.
+3. Run the executable to launch the ANSI-colored CMD console and enter between **1 and 10 Gemini API keys** when prompted.
 
 ### Option 2: Run from Source
 1. **Clone the repository:**
